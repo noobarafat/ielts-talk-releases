@@ -1,3 +1,5 @@
+<img src="docs/favicon.svg" alt="IELTS Talk logo" width="96">
+
 # IELTS Talk: Android downloads
 
 IELTS Talk is a free Android app for practising IELTS Speaking in voice calls with other learners near your band.

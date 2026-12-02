@@ -22,7 +22,9 @@
 <meta name="twitter:description" content="Free voice calls with learners near your band. Same cue card, live timer.">
 <meta name="twitter:image" content="https://noobarafat.github.io/ielts-talk-releases/og-image.png">
 
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='11' fill='%232747F5'/%3E%3Cg fill='%23fff' transform='translate(6.84 6.84) scale(.93)'%3E%3Crect x='3' y='10' width='2' height='4' rx='1'/%3E%3Crect x='7' y='6' width='2' height='12' rx='1'/%3E%3Crect x='11' y='2' width='2' height='20' rx='1'/%3E%3Crect x='15' y='6' width='2' height='12' rx='1'/%3E%3Crect x='19' y='10' width='2' height='4' rx='1'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
@@ -62,7 +64,9 @@
   /* Header */
   .top { display: flex; align-items: center; padding-top: 24px; padding-bottom: 8px; }
   .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; }
-  .brand svg { width: 36px; height: 36px; flex: none; }
+  .brand img { width: 36px; height: 36px; flex: none; display: block; }
+  .foot-brand { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; color: var(--ink); font: 700 16px/1 var(--heading); }
+  .foot-brand img { width: 28px; height: 28px; display: block; }
   .brand span { font: 700 19px/1 var(--heading); }
 
   /* Hero */
@@ -134,7 +138,8 @@
   .requirements { color: var(--muted); font-size: 14px; margin: 28px 0 0; }
 
   /* Footer */
-  footer { padding: 40px 0 36px; color: var(--muted); font-size: 14px; }
+  footer { color: var(--muted); font-size: 14px; }
+  footer.wrap { padding-top: 40px; padding-bottom: 36px; } /* .wrap alone would reset the top/bottom padding */
   footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 10px; }
   footer a { font-weight: 500; }
 
@@ -161,16 +166,7 @@
 
 <header class="wrap top">
   <a class="brand" href="./" aria-label="IELTS Talk home">
-    <svg viewBox="0 0 36 36" aria-hidden="true">
-      <rect width="36" height="36" rx="11" fill="#2747F5"/>
-      <g fill="#fff" transform="translate(6.84 6.84) scale(0.93)">
-        <rect x="3" y="10" width="2" height="4" rx="1"/>
-        <rect x="7" y="6" width="2" height="12" rx="1"/>
-        <rect x="11" y="2" width="2" height="20" rx="1"/>
-        <rect x="15" y="6" width="2" height="12" rx="1"/>
-        <rect x="19" y="10" width="2" height="4" rx="1"/>
-      </g>
-    </svg>
+    <img src="favicon.svg" width="36" height="36" alt="">
     <span>IELTS Talk</span>
   </a>
 </header>
@@ -235,6 +231,7 @@
 </main>
 
 <footer class="wrap">
+  <div class="foot-brand"><img src="favicon.svg" width="28" height="28" alt=""><span>IELTS Talk</span></div>
   <nav aria-label="Footer">
     <a href="privacy.html">Privacy Policy</a>
     <a href="https://github.com/noobarafat/ielts-talk-releases/issues">Need help? Open an issue</a>
