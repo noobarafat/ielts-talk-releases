@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS Talk: free IELTS speaking practice for Android</title>
+<meta name="description" content="Practice IELTS speaking with a real partner, free. Voice calls with learners near your band, the same cue card and a live timer. Download for Android.">
+<meta name="theme-color" content="#F5F6FA">
+<link rel="canonical" href="https://noobarafat.github.io/ielts-talk-releases/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="IELTS Talk">
+<meta property="og:url" content="https://noobarafat.github.io/ielts-talk-releases/">
+<meta property="og:title" content="IELTS Talk: practice IELTS speaking with a real partner, free">
+<meta property="og:description" content="Free voice calls with learners near your band. Same cue card, live timer. Download for Android.">
+<meta property="og:image" content="https://noobarafat.github.io/ielts-talk-releases/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="IELTS Talk: Practice IELTS speaking with a real partner, free.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IELTS Talk: practice IELTS speaking with a real partner, free">
+<meta name="twitter:description" content="Free voice calls with learners near your band. Same cue card, live timer.">
+<meta name="twitter:image" content="https://noobarafat.github.io/ielts-talk-releases/og-image.png">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='11' fill='%232747F5'/%3E%3Cg fill='%23fff' transform='translate(6.84 6.84) scale(.93)'%3E%3Crect x='3' y='10' width='2' height='4' rx='1'/%3E%3Crect x='7' y='6' width='2' height='12' rx='1'/%3E%3Crect x='11' y='2' width='2' height='20' rx='1'/%3E%3Crect x='15' y='6' width='2' height='12' rx='1'/%3E%3Crect x='19' y='10' width='2' height='4' rx='1'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --bg: #F5F6FA;
+    --surface: #FFFFFF;
+    --border: #E4E7EC;
+    --ink: #101828;
+    --muted: #475467;
+    --primary: #2747F5;
+    --primary-pressed: #1A35C7;
+    --primary-soft: #EBEFFF;
+    --accent: #FF6B35;
+    --success: #12B76A;
+    --success-soft: #ECFDF3;
+    --success-text: #067647;
+    --tip-bg: #FFF6ED;
+    --tip-border: #FEDFC8;
+    --tip-text: #7A2E0E;
+    --heading: "Space Grotesk", system-ui, sans-serif;
+    --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 16px/1.55 var(--body);
+  }
+  a { color: var(--primary); }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-family: var(--heading); margin: 0; }
+
+  /* Header */
+  .top { display: flex; align-items: center; padding-top: 24px; padding-bottom: 8px; }
+  .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; }
+  .brand svg { width: 36px; height: 36px; flex: none; }
+  .brand span { font: 700 19px/1 var(--heading); }
+
+  /* Hero */
+  .hero { padding: 28px 0 8px; display: grid; gap: 32px; align-items: center; }
+  .pill {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--success-soft); color: var(--success-text);
+    font-size: 13px; font-weight: 600; padding: 6px 12px; border-radius: 999px; margin: 0 0 16px;
+  }
+  .pill i { width: 8px; height: 8px; border-radius: 50%; background: var(--success); }
+  h1 { font-size: clamp(32px, 8.6vw, 52px); line-height: 1.1; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); font-size: 17px; margin: 16px 0 28px; max-width: 34em; }
+  .btn {
+    display: flex; align-items: center; justify-content: center; gap: 10px;
+    width: 100%; max-width: 420px; min-height: 58px; padding: 0 24px;
+    background: var(--primary); color: #fff; text-decoration: none;
+    font: 600 18px/1.2 var(--body); border-radius: 16px;
+    box-shadow: 0 12px 28px rgba(39, 71, 245, 0.35);
+    transition: background-color .15s ease, transform .15s ease;
+  }
+  .btn:hover { background: var(--primary-pressed); }
+  .btn:active { transform: translateY(1px); }
+  .btn:focus-visible { outline: 3px solid var(--primary-soft); outline-offset: 3px; }
+  .btn svg { width: 24px; height: 24px; flex: none; }
+  .release { color: var(--muted); font-size: 14px; margin: 12px 0 0; min-height: 1.5em; }
+
+  .qr { display: none; }
+
+  /* Sections */
+  section.block { padding: 36px 0 0; }
+  h2 { font-size: 24px; line-height: 1.2; letter-spacing: -0.01em; margin-bottom: 16px; }
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 20px;
+  }
+
+  /* Install steps */
+  .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; counter-reset: step; }
+  .steps li {
+    counter-increment: step; display: grid; grid-template-columns: 36px 1fr; gap: 12px; align-items: start;
+    background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 14px 16px;
+  }
+  .steps li::before {
+    content: counter(step); width: 36px; height: 36px; border-radius: 12px;
+    display: grid; place-items: center;
+    background: var(--primary-soft); color: var(--primary); font: 700 17px/1 var(--heading);
+  }
+  .steps li span { padding-top: 6px; }
+  .tip {
+    margin-top: 12px; background: var(--tip-bg); border: 1px solid var(--tip-border); color: var(--tip-text);
+    border-radius: 18px; padding: 14px 16px; font-size: 14px;
+  }
+
+  /* Features */
+  .features { display: grid; gap: 12px; }
+  .feature { display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start; }
+  .feature .icon {
+    width: 44px; height: 44px; border-radius: 12px; background: var(--primary-soft);
+    display: grid; place-items: center;
+  }
+  .feature .icon svg { width: 24px; height: 24px; fill: var(--primary); }
+  .feature h3 { font-size: 17px; font-weight: 600; margin: 2px 0 4px; }
+  .feature p { margin: 0; color: var(--muted); font-size: 15px; }
+
+  /* Updates */
+  .updates { background: var(--primary-soft); border-color: transparent; color: var(--primary); }
+  .updates h2 { color: var(--primary); margin-bottom: 8px; }
+  .updates p { margin: 0; }
+
+  .requirements { color: var(--muted); font-size: 14px; margin: 28px 0 0; }
+
+  /* Footer */
+  footer { padding: 40px 0 36px; color: var(--muted); font-size: 14px; }
+  footer nav { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-bottom: 10px; }
+  footer a { font-weight: 500; }
+
+  /* Tablet and desktop */
+  @media (min-width: 760px) {
+    .features { grid-template-columns: repeat(3, 1fr); }
+    .feature { grid-template-columns: 1fr; }
+  }
+  @media (min-width: 900px) {
+    .top { padding-top: 32px; }
+    .hero { grid-template-columns: 1fr auto; gap: 56px; padding-top: 48px; }
+    .qr {
+      display: block; text-align: center; background: var(--surface);
+      border: 1px solid var(--border); border-radius: 24px; padding: 24px 24px 20px;
+    }
+    .qr img { display: block; width: 200px; height: 200px; image-rendering: pixelated; margin: 0 auto; }
+    .qr strong { display: block; font: 600 18px/1.3 var(--heading); margin-top: 12px; }
+    .qr span { color: var(--muted); font-size: 14px; }
+    .steps { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="brand" href="./" aria-label="IELTS Talk home">
+    <svg viewBox="0 0 36 36" aria-hidden="true">
+      <rect width="36" height="36" rx="11" fill="#2747F5"/>
+      <g fill="#fff" transform="translate(6.84 6.84) scale(0.93)">
+        <rect x="3" y="10" width="2" height="4" rx="1"/>
+        <rect x="7" y="6" width="2" height="12" rx="1"/>
+        <rect x="11" y="2" width="2" height="20" rx="1"/>
+        <rect x="15" y="6" width="2" height="12" rx="1"/>
+        <rect x="19" y="10" width="2" height="4" rx="1"/>
+      </g>
+    </svg>
+    <span>IELTS Talk</span>
+  </a>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div>
+      <p class="pill"><i></i>Free for Android</p>
+      <h1>Practice IELTS speaking with a real partner, free.</h1>
+      <p class="lead">Free voice calls with learners near your band. You both see the same cue card, with a live timer.</p>
+      <a class="btn" id="download" href="https://github.com/noobarafat/ielts-talk-releases/releases/latest/download/IELTS-Talk.apk">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M5 20h14v-2H5v2zM19 9h-4V3H9v6H5l7 7 7-7z"/></svg>
+        Download for Android
+      </a>
+      <p class="release" id="release" hidden></p>
+    </div>
+    <aside class="qr">
+      <img src="qr.png" width="200" height="200" alt="QR code that opens this download page">
+      <strong>Scan to download</strong>
+      <span>Open your phone camera and point it here.</span>
+    </aside>
+  </section>
+
+  <section class="block" aria-labelledby="install">
+    <h2 id="install">How to install</h2>
+    <ol class="steps">
+      <li><span>Tap <strong>Download for Android</strong>.</span></li>
+      <li><span>Open <strong>IELTS-Talk.apk</strong> when the download finishes.</span></li>
+      <li><span>If Android asks, allow <strong>Install unknown apps</strong> for your browser or WhatsApp, then tap <strong>Install</strong>.</span></li>
+      <li><span>If Play Protect warns you, tap <strong>More details</strong>, then <strong>Install anyway</strong>.</span></li>
+    </ol>
+    <p class="tip"><strong>Samsung phones:</strong> if the install is blocked, turn off <strong>Auto Blocker</strong>
+      (Settings &gt; Security and privacy &gt; Auto Blocker) while you install, then turn it back on.</p>
+  </section>
+
+  <section class="block" aria-labelledby="features">
+    <h2 id="features">What you get</h2>
+    <div class="features">
+      <div class="card feature">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 6l2.29 2.29-4.88 4.88-4-4L2 16.59 3.41 18l6-6 4 4 6.3-6.29L22 12V6z"/></svg></div>
+        <div><h3>Matched near your band</h3><p>We pair you with a learner close to your IELTS band, usually within seconds.</p></div>
+      </div>
+      <div class="card feature">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.53 19.65l1.34.56v-9.03l-2.43 5.86c-.41 1.02.08 2.19 1.09 2.61zm19.5-3.7L17.07 3.98c-.31-.75-1.04-1.21-1.81-1.23-.26 0-.53.04-.79.15L7.1 5.95c-.75.31-1.21 1.03-1.23 1.8-.01.27.04.54.15.8l4.96 11.97c.31.76 1.05 1.22 1.83 1.23.26 0 .52-.05.77-.15l7.36-3.05c1.02-.42 1.51-1.59 1.09-2.6zM7.88 8.75c-.55 0-1-.45-1-1s.45-1 1-1 1 .45 1 1-.45 1-1 1zm-2 11c0 1.1.9 2 2 2h1.45l-3.45-8.34v6.34z"/></svg></div>
+        <div><h3>Part 1, 2 and 3 cue cards</h3><p>You both see the same card, with a Part 2 timer: 1 minute to prepare, 2 to speak.</p></div>
+      </div>
+      <div class="card feature">
+        <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4zm-2 16l-4-4 1.41-1.41L10 14.17l6.59-6.59L18 9l-8 8z"/></svg></div>
+        <div><h3>Report and block in one tap</h3><p>Rude partner? Report or block them right after the call.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="updates">
+    <div class="card updates">
+      <h2 id="updates">Updates</h2>
+      <p>IELTS Talk updates itself. When a new version is out, tap <strong>Update now</strong> in the app. No need to download it again from here.</p>
+    </div>
+  </section>
+
+  <p class="requirements">Needs Android 7 or newer on a 64-bit phone (almost every phone from the last 6 years). iPhone is not available yet.</p>
+</main>
+
+<footer class="wrap">
+  <nav aria-label="Footer">
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="https://github.com/noobarafat/ielts-talk-releases/issues">Need help? Open an issue</a>
+  </nav>
+  <div>Made by Buildsign Digital, Dhaka</div>
+</footer>
+
+<script>
+  // Shows "Version x.y.z · size · date" under the button. Hidden if GitHub can't be reached.
+  (async () => {
+    const line = document.getElementById('release');
+    try {
+      const res = await fetch('https://api.github.com/repos/noobarafat/ielts-talk-releases/releases/latest',
+        { headers: { Accept: 'application/vnd.github+json' } });
+      if (!res.ok) return;
+      const release = await res.json();
+      const apk = (release.assets || []).find(a => a.name === 'IELTS-Talk.apk');
+      const version = /^v?(\d+\.\d+\.\d+)/.exec(release.tag_name || '');
+      if (!apk || !version) return;
+      const size = (apk.size / 1048576).toFixed(1) + ' MB';
+      const date = new Date(release.published_at)
+        .toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' });
+      line.textContent = `Version ${version[1]} · ${size} · Released ${date}`;
+      line.hidden = false;
+    } catch (_) { /* leave the line hidden */ }
+  })();
+</script>
+</body>
+</html>
