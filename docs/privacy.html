@@ -22,73 +22,116 @@
     margin: 0; background: var(--bg); color: var(--ink);
     font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   }
-  main {
-    max-width: 720px; margin: 0 auto; padding: 32px 16px 48px;
-  }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 48px; }
   .card {
     background: var(--surface); border: 1px solid var(--border);
     border-radius: 20px; padding: 24px 20px;
   }
   h1 { font-size: 1.75rem; line-height: 1.2; margin: 0 0 4px; }
   h2 { font-size: 1.15rem; margin: 28px 0 8px; }
-  p, ul { margin: 0 0 12px; }
-  ul { padding-left: 1.25rem; }
+  p, ul, ol { margin: 0 0 12px; }
+  ul, ol { padding-left: 1.25rem; }
   li { margin-bottom: 4px; }
   .updated { color: var(--muted); margin-bottom: 20px; }
   a { color: var(--primary); }
   strong { font-weight: 600; }
+  nav.links { margin-top: 24px; color: var(--muted); font-size: 0.95rem; }
+  nav.links a { margin-right: 16px; }
 </style>
 </head>
 <body>
 <main>
 <div class="card">
   <h1>IELTS Talk Privacy Policy</h1>
-  <p class="updated">Last updated: 2 December 2026</p>
+  <p class="updated">Last updated: 17 December 2026</p>
 
   <p>IELTS Talk is a free app for practising the IELTS Speaking test in voice calls with other learners.
   It is made by K. M. Arafat Islam (Buildsign Digital), Dhaka, Bangladesh. This page explains what the app
-  stores, why, and how you can delete it.</p>
+  collects, why, who else handles it, and how you can delete it.</p>
 
   <h2>Who can use IELTS Talk</h2>
   <p>You must be 18 or older to use IELTS Talk.</p>
 
-  <h2>What we store</h2>
+  <h2>What we store about you</h2>
   <ul>
-    <li><strong>Account:</strong> when you sign in with Google, we receive your Google account email,
-      name and Google user ID, so you can log in. We get nothing else from your Google account.</li>
-    <li><strong>Profile:</strong> your display name, gender, IELTS band and match preference.</li>
-    <li><strong>Activity:</strong> your call history (who you were matched with and when), ratings,
-      reports and blocks.</li>
+    <li><strong>Google sign-in:</strong> your Google account email, name and Google user ID, so you can log in.
+      We get nothing else from your Google account (no contacts, no files, no password).</li>
+    <li><strong>Profile:</strong> display name, gender, speaking band, target band (if you choose one) and
+      match preference. We also keep your average rating, number of ratings and number of calls.</li>
+    <li><strong>Calls:</strong> who you were matched with, when each call started and ended, and which
+      IELTS part you practised. Never the audio.</li>
+    <li><strong>Ratings, reports and blocks:</strong> the stars you give and receive, reports you send
+      (reason and an optional note you write), and people you block.</li>
+    <li><strong>Favourites and direct calls:</strong> partners you save as favourites, and call requests
+      between you and a favourite (who called whom, when, and the answer).</li>
+    <li><strong>Invite codes:</strong> your invite code and, if you used a friend's code, who invited you.</li>
+    <li><strong>Practice slots:</strong> times you booked or joined. Other users only see the time and how
+      many people booked it, not who.</li>
+    <li><strong>Usage:</strong> when you were last online (kept for about a day), the days you opened the app,
+      and a short waiting list entry while you search for a partner. We use these to show how many people are
+      online, to keep your daily streak, and to see how the app is used.</li>
   </ul>
-  <p>We use this to log you in, match you with suitable partners and keep the community safe.
-  Your partner only sees your name, band and rating.</p>
-  <p>This data is stored on Supabase, on servers in Mumbai, India.</p>
+  <p>We use this to log you in, match you with suitable partners, show your progress (rating, streak, invites)
+  and keep the community safe. A partner only sees your name, band and rating.</p>
+  <p>This data is stored on Supabase, on servers in Mumbai, India. We do not store photos or other files.</p>
 
   <h2>Calls</h2>
   <ul>
-    <li>Your voice goes directly between the two phones (WebRTC).</li>
-    <li>Calls are never recorded or stored.</li>
-    <li>Some calls may be relayed through a TURN server when the two phones cannot connect directly.
-      The relay only passes the audio along; it does not record or store it.</li>
+    <li>Your voice goes directly between the two phones (WebRTC). Calls are never recorded or stored.</li>
+    <li>To set up a call, the two phones exchange connection details (including network addresses) through
+      Supabase Realtime. This is how any internet call works.</li>
+    <li>When the two phones cannot connect directly, the audio is relayed through a TURN server run by
+      Cloudflare or Metered. The relay only passes the encrypted audio along; it does not record it.</li>
   </ul>
 
-  <h2>Microphone</h2>
-  <p>The app uses your microphone only during a call.</p>
+  <h2>Microphone and notifications</h2>
+  <p>The app uses your microphone only during a call. It shows a notification while a call is running (so it
+  keeps working with the screen off) and, if you book a practice slot, a reminder 10 minutes before. These
+  reminders are created on your phone; we do not use a push notification service.</p>
+
+  <h2>Crash reports</h2>
+  <p>To find and fix crashes, the app can send crash reports to Firebase Crashlytics (Google). A report
+  contains the error and where in the app it happened, your phone model, Android version, app version, a
+  random installation ID that Crashlytics creates, and short app events before the crash (for example
+  "call: reconnecting"). It does <strong>not</strong> contain your name, email, user ID or anything you say
+  in calls. Google keeps crash reports for 90 days.</p>
+
+  <h2>Stored on your phone only</h2>
+  <p>Your settings (for example low data mode) and the app's on/off switches for features are saved on your
+  phone. Deleting the app removes them.</p>
 
   <h2>What we do not collect</h2>
-  <p>We do not collect your location, contacts, photos or payment details. There are no ads, and we
-  do not sell your data.</p>
+  <p>We do not collect your location, contacts, photos or payment details. There are no ads, and we do not
+  sell or share your data for advertising.</p>
 
   <h2>Safety</h2>
-  <p>You can report abusive users from the app. An account that is reported by 3 different users is banned.</p>
-  <p>The app owner can see your name, email and reports to keep the community safe, and can suspend accounts that break the rules.</p>
+  <p>You can report or block a user during or after a call. Blocked users are never matched with you again.
+  An account reported by 3 different users is banned.</p>
+  <p>The app owner can see names, emails, reports and usage numbers to keep the community safe, and can
+  suspend accounts that break the rules.</p>
+
+  <h2>How long we keep data</h2>
+  <p>We keep your data while you have an account. Online status is removed after about a day.
+  When you delete your account, everything listed above is deleted at once. If the team ever took action on
+  your account (for example a ban), a short record of that action (your former user ID, the action and the
+  reason) is kept for safety. Daily totals (for example "12 calls today") contain no personal data.</p>
 
   <h2>Delete your data</h2>
-  <p>In the app, go to <strong>Home &gt; avatar menu &gt; Delete account</strong>. This deletes your
-  account and all of its data immediately.</p>
+  <p>In the app, open <strong>Profile &gt; Delete my account</strong> (or <strong>Home &gt; avatar menu &gt;
+  Delete account</strong>). This deletes your account and all of its data immediately.
+  See <a href="delete-account.html">Delete your account</a> for more, including how to ask without the app.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we will update this page and the date at the top.</p>
 
   <h2>Contact</h2>
-  <p>Contact: open an issue at <a href="https://github.com/noobarafat/ielts-talk-releases/issues">https://github.com/noobarafat/ielts-talk-releases/issues</a></p>
+  <p>Open an issue at <a href="https://github.com/noobarafat/ielts-talk-releases/issues">github.com/noobarafat/ielts-talk-releases/issues</a>. Please do not post private details there.</p>
+  <nav class="links">
+    <a href="index.html">IELTS Talk</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms of Use</a>
+    <a href="delete-account.html">Delete your account</a>
+  </nav>
 </div>
 </main>
 </body>
