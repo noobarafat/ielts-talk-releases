@@ -33,104 +33,84 @@
   ul, ol { padding-left: 1.25rem; }
   li { margin-bottom: 4px; }
   .updated { color: var(--muted); margin-bottom: 20px; }
-  a { color: var(--primary); }
+  a { color: var(--primary); overflow-wrap: anywhere; }
   strong { font-weight: 600; }
+  code { font: 0.9em ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
   nav.links { margin-top: 24px; color: var(--muted); font-size: 0.95rem; }
-  nav.links a { margin-right: 16px; }
+  nav.links a { display: inline-block; margin: 0 16px 8px 0; min-height: 24px; }
 </style>
 </head>
 <body>
 <main>
 <div class="card">
   <h1>IELTS Talk Privacy Policy</h1>
-  <p class="updated">Last updated: 17 December 2026</p>
+  <p class="updated">Last updated: 23 December 2026</p>
 
-  <p>IELTS Talk is a free app for practising the IELTS Speaking test in voice calls with other learners.
-  It is made by K. M. Arafat Islam (Buildsign Digital), Dhaka, Bangladesh. This page explains what the app
-  collects, why, who else handles it, and how you can delete it.</p>
+  <p>IELTS Talk is a free app for practising the IELTS Speaking test in voice calls with other learners. It is made by K. M. Arafat Islam (Buildsign Digital), Dhaka, Bangladesh. This page explains what the app collects, why, who else handles it, and how you can delete it.</p>
 
   <h2>Who can use IELTS Talk</h2>
-  <p>You must be 18 or older to use IELTS Talk.</p>
+  <p>You must be 18 or older to use IELTS Talk. The app is not meant for children.</p>
 
   <h2>What we store about you</h2>
   <ul>
-    <li><strong>Google sign-in:</strong> your Google account email, name and Google user ID, so you can log in.
-      We get nothing else from your Google account (no contacts, no files, no password).</li>
-    <li><strong>Profile:</strong> display name, gender, speaking band, target band (if you choose one) and
-      match preference. We also keep your average rating, number of ratings and number of calls.</li>
-    <li><strong>Calls:</strong> who you were matched with, when each call started and ended, and which
-      IELTS part you practised. Never the audio.</li>
-    <li><strong>Ratings, reports and blocks:</strong> the stars you give and receive, reports you send
-      (reason and an optional note you write), and people you block.</li>
-    <li><strong>Favourites and direct calls:</strong> partners you save as favourites, and call requests
-      between you and a favourite (who called whom, when, and the answer).</li>
+    <li><strong>Google sign-in:</strong> your Google account email, name and Google user ID, so you can log in. We get nothing else from your Google account (no contacts, no files, no password).</li>
+    <li><strong>Profile:</strong> display name, gender, speaking band, target band (if you choose one) and match preference. We also keep your average rating, number of ratings and number of calls.</li>
+    <li><strong>Calls:</strong> who you were matched with, when each call started and ended, and which IELTS part you practised. Never the audio.</li>
+    <li><strong>Ratings, reports and blocks:</strong> the stars you give and receive, reports you send (reason and an optional note you write), and people you block.</li>
+    <li><strong>Favourites and direct calls:</strong> partners you save as favourites, and call requests between you and a favourite (who called whom, when, and the answer).</li>
     <li><strong>Invite codes:</strong> your invite code and, if you used a friend's code, who invited you.</li>
-    <li><strong>Practice slots:</strong> times you booked or joined. Other users only see the time and how
-      many people booked it, not who.</li>
-    <li><strong>Usage:</strong> when you were last online (kept for about a day), the days you opened the app,
-      and a short waiting list entry while you search for a partner. We use these to show how many people are
-      online, to keep your daily streak, and to see how the app is used.</li>
+    <li><strong>Practice slots:</strong> times you booked or joined. Other users only see the time and how many people booked it, not who.</li>
+    <li><strong>Usage:</strong> when you were last online (kept for about a day), the days you opened the app, and a short waiting list entry while you search for a partner. We use these to show how many people are online, to keep your daily streak, and to see how the app is used.</li>
+    <li><strong>Limits and abuse protection:</strong> counters of recent requests (for example how often call relay details were requested), kept for 2 days, and the number of calls you had today. These keep the service free and stop misuse.</li>
+    <li><strong>App version:</strong> the build number of the app you use. The server uses it to give calls between two up-to-date apps a private connection, and to ask you to update when a version is too old.</li>
   </ul>
-  <p>We use this to log you in, match you with suitable partners, show your progress (rating, streak, invites)
-  and keep the community safe. A partner only sees your name, band and rating.</p>
+  <p>We use this to log you in, match you with suitable partners, show your progress (rating, streak, invites), keep the service within its free limits and keep the community safe. A call partner sees your name, gender, band, target band, rating and number of calls, never your email or account status.</p>
   <p>This data is stored on Supabase, on servers in Mumbai, India. We do not store photos or other files.</p>
 
   <h2>Calls</h2>
   <ul>
-    <li>Your voice goes directly between the two phones (WebRTC). Calls are never recorded or stored.</li>
-    <li>To set up a call, the two phones exchange connection details (including network addresses) through
-      Supabase Realtime. This is how any internet call works.</li>
-    <li>When the two phones cannot connect directly, the audio is relayed through a TURN server run by
-      Cloudflare or Metered. The relay only passes the encrypted audio along; it does not record it.</li>
+    <li>Your voice goes directly between the two phones (WebRTC) and is encrypted from one phone to the other. Calls are never recorded or stored.</li>
+    <li>To set up a call, the two phones exchange connection details (including network addresses) through Supabase Realtime. This is how any internet call works.</li>
+    <li>When the two phones cannot connect directly, the audio is relayed through a TURN server run by Cloudflare or Metered. The relay only passes the encrypted audio along; it cannot listen to it and does not record it.</li>
   </ul>
 
   <h2>Microphone and notifications</h2>
-  <p>The app uses your microphone only during a call. It shows a notification while a call is running (so it
-  keeps working with the screen off) and, if you book a practice slot, a reminder 10 minutes before. These
-  reminders are created on your phone; we do not use a push notification service.</p>
+  <p>The app uses your microphone only during a call. It shows a notification while a call is running (so it keeps working with the screen off) and, if you book a practice slot, a reminder 10 minutes before. These reminders are created on your phone; we do not use a push notification service.</p>
 
-  <h2>Crash reports</h2>
-  <p>To find and fix crashes, the app can send crash reports to Firebase Crashlytics (Google). A report
-  contains the error and where in the app it happened, your phone model, Android version, app version, a
-  random installation ID that Crashlytics creates, and short app events before the crash (for example
-  "call: reconnecting"). It does <strong>not</strong> contain your name, email, user ID or anything you say
-  in calls. Google keeps crash reports for 90 days.</p>
+  <h2>Errors and crash reports</h2>
+  <ul>
+    <li><strong>Error log on your phone:</strong> when the app hits an error, a short note (the error and where it happened) is saved on your phone, at most the last 50. It is not sent anywhere. You can send it to us yourself from Settings &gt; Share error log if you want help.</li>
+    <li><strong>Crash reports (if turned on in a future version):</strong> the app can send crash reports to Firebase Crashlytics (Google). A report contains the error and where in the app it happened, your phone model, Android version, app version, a random installation ID that Crashlytics creates, and short app events before the crash (for example &quot;call: reconnecting&quot;). It does not contain your name, email, user ID or anything you say in calls. Google keeps crash reports for 90 days.</li>
+  </ul>
 
   <h2>Stored on your phone only</h2>
-  <p>Your settings (for example low data mode) and the app's on/off switches for features are saved on your
-  phone. Deleting the app removes them.</p>
+  <p>Your settings (for example low data mode), the error log and the app's on/off switches for features are saved on your phone. Deleting the app removes them.</p>
 
   <h2>What we do not collect</h2>
-  <p>We do not collect your location, contacts, photos or payment details. There are no ads, and we do not
-  sell or share your data for advertising.</p>
+  <p>We do not collect your location, contacts, photos or payment details. There are no ads, and we do not sell or share your data for advertising.</p>
 
   <h2>Safety</h2>
-  <p>You can report or block a user during or after a call. Blocked users are never matched with you again.
-  After a report, you and that user are matched with other people first, and meet again only if nobody else
-  is free after about 20 seconds.</p>
-  <p>Fair play pause: if 3 different people report someone within 24 hours, or 3 different people block them
-  within 24 hours, that account is paused from matching, practice slots and favourite calls for 24 hours.
-  This is decided automatically on our server from the count of reports and blocks; the app owner can lift a
-  pause early. A call already running is allowed to finish.</p>
-  <p>The app owner can see names, emails, reports and usage numbers to keep the community safe, and can
-  suspend accounts that break the rules.</p>
+  <ul>
+    <li>You can report or block a user during or after a call. Blocked users are never matched with you again. After a report, you and that user are matched with other people first, and meet again only if nobody else is free after about 20 seconds.</li>
+    <li>Fair play pause: if 3 different people report someone within 24 hours, or 3 different people block them within 24 hours, that account is paused from matching, practice slots and favourite calls for 24 hours. This is decided automatically on our server from the count of reports and blocks; the app owner can lift a pause early. A call already running is allowed to finish.</li>
+    <li>The app owner can see names, emails, reports and usage numbers to keep the community safe, and can suspend or ban accounts that break the Community Rules.</li>
+  </ul>
 
   <h2>How long we keep data</h2>
-  <p>We keep your data while you have an account. Online status is removed after about a day.
-  When you delete your account, everything listed above is deleted at once. If the team ever took action on
-  your account (for example a ban), a short record of that action (your former user ID, the action and the
-  reason) is kept for safety. Daily totals (for example "12 calls today") contain no personal data.</p>
+  <p>We keep your data while you have an account. Online status is removed after about a day, request counters after 2 days. When you delete your account, everything listed above is deleted at once. If the team ever took action on your account (for example a ban), a short record of that action (your former user ID, the action and the reason) is kept for safety. Daily totals (for example &quot;12 calls today&quot;) contain no personal data.</p>
 
   <h2>Delete your data</h2>
-  <p>In the app, open <strong>Profile &gt; Delete my account</strong> (or <strong>Home &gt; avatar menu &gt;
-  Delete account</strong>). This deletes your account and all of its data immediately.
-  See <a href="delete-account.html">Delete your account</a> for more, including how to ask without the app.</p>
+  <p>In the app, open Profile &gt; Delete my account (or Home &gt; avatar menu &gt; Delete account). This deletes your account and all of its data immediately. The &quot;Delete your account&quot; page (<a href="delete-account.html">https://noobarafat.github.io/ielts-talk-releases/delete-account.html</a>) has more, including how to ask without the app.</p>
+
+  <h2>Not affiliated</h2>
+  <p>IELTS Talk is an independent practice app. It is not affiliated with, endorsed by or connected to IELTS, the British Council, IDP: IELTS Australia or Cambridge University Press &amp; Assessment.</p>
 
   <h2>Changes</h2>
   <p>If this policy changes, we will update this page and the date at the top.</p>
 
   <h2>Contact</h2>
   <p>Email <a href="mailto:kmarafatislam@gmail.com">kmarafatislam@gmail.com</a> with any question about your data or this policy.</p>
+
   <nav class="links">
     <a href="index.html">IELTS Talk</a>
     <a href="privacy.html">Privacy Policy</a>

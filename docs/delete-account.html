@@ -33,53 +33,53 @@
   ul, ol { padding-left: 1.25rem; }
   li { margin-bottom: 4px; }
   .updated { color: var(--muted); margin-bottom: 20px; }
-  a { color: var(--primary); }
+  a { color: var(--primary); overflow-wrap: anywhere; }
   strong { font-weight: 600; }
+  code { font: 0.9em ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
   nav.links { margin-top: 24px; color: var(--muted); font-size: 0.95rem; }
-  nav.links a { margin-right: 16px; }
+  nav.links a { display: inline-block; margin: 0 16px 8px 0; min-height: 24px; }
 </style>
 </head>
 <body>
 <main>
 <div class="card">
   <h1>Delete your IELTS Talk account</h1>
-  <p class="updated">Last updated: 17 December 2026</p>
+  <p class="updated">Last updated: 23 December 2026</p>
 
-  <p>IELTS Talk is made by K. M. Arafat Islam (Buildsign Digital). You can delete your account and its data
-  at any time, for free.</p>
+  <p>IELTS Talk is made by K. M. Arafat Islam (Buildsign Digital). You can delete your account and its data at any time, for free.</p>
 
   <h2>In the app (fastest)</h2>
   <ol>
     <li>Open IELTS Talk and sign in.</li>
-    <li>Tap your avatar at the top of Home, then <strong>Profile</strong>.</li>
+    <li>Tap your avatar at the top of Home, then Profile.</li>
     <li>Scroll down and tap <strong>Delete my account</strong>.</li>
-    <li>Type <strong>DELETE</strong> and confirm.</li>
+    <li>Type DELETE and confirm.</li>
   </ol>
-  <p>You can also use <strong>Home &gt; avatar menu &gt; Delete account</strong>. The deletion happens right
-  away and you are signed out.</p>
+  <p>You can also use Home &gt; avatar menu &gt; Delete account. The deletion happens right away and you are signed out.</p>
 
   <h2>Without the app</h2>
-  <p>If you cannot open the app, email <a href="mailto:kmarafatislam@gmail.com?subject=Delete%20my%20account">kmarafatislam@gmail.com</a>
-  with the subject "Delete my account". Send it from the Google account you sign in with, so we know the
-  account is yours. We delete the account within 30 days and reply to confirm.</p>
+  <p>If you cannot open the app, email <a href="mailto:kmarafatislam@gmail.com">kmarafatislam@gmail.com</a> with the subject &quot;Delete my account&quot;. Send it from the Google account you sign in with, so we know the account is yours. We delete the account within 30 days and reply to confirm.</p>
 
   <h2>What is deleted</h2>
   <ul>
     <li>Your sign-in (Google email, name and ID as stored by us).</li>
     <li>Your profile: name, gender, bands, match preference, rating and call count.</li>
-    <li>Your call history, ratings, reports, blocks, favourites, call requests, invite code and invites,
-      practice slot bookings, online status and activity days.</li>
+    <li>Your call history, ratings, reports, blocks, favourites, call requests, invite code and invites, practice slot bookings, online status, activity days, fair play records, request counters and the app version record.</li>
     <li>Any files stored for your account (the app does not store files today).</li>
   </ul>
 
   <h2>What is kept</h2>
   <ul>
-    <li>If the team took action on your account (for example a ban), a short record of that action (your
-      former user ID, the action and the reason) is kept for safety, so banned users cannot simply return.</li>
+    <li>If the team took action on your account (for example a ban), a short record of that action (your former user ID, the action and the reason) is kept for safety, so banned users cannot simply return.</li>
     <li>Daily totals with no personal data (for example the number of calls on a day).</li>
     <li>Crash reports, if any, contain no name, email or user ID and are deleted by Google after 90 days.</li>
+    <li>Calls are never recorded, so there is no audio to delete.</li>
+    <li>The error log on your phone is removed when you uninstall the app.</li>
   </ul>
-  <p>Calls are never recorded, so there is no audio to delete.</p>
+
+  <h2>How it works (for reviewers)</h2>
+  <p>In the app, Delete my account calls the <code>delete-account</code> Supabase Edge Function with the user's own sign-in token. It deletes the user's storage files, the profile (every table that refers to it is deleted with it through <code>on delete cascade</code>) and the sign-in record. If that function is switched off, the database function <code>delete_my_account()</code> does the same.</p>
+
   <nav class="links">
     <a href="index.html">IELTS Talk</a>
     <a href="privacy.html">Privacy Policy</a>
